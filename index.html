@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RMAGA Pages Synthetic Test</title>
+<style>
+:root{font:100%/1.5 system-ui,sans-serif;color:#19242f;background:#eff4f7}
+main{max-width:34rem;margin:8vh auto;padding:1.5rem;background:#fff;border-radius:1rem}
+button{min-height:44px;padding:.55rem 1rem;border:0;border-radius:.5rem;background:#06485e;color:white;font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #d68015;outline-offset:3px}
+</style>
+<main>
+<h1>GitHub Pages control test</h1>
+<p id="version">Fixture version: 1</p>
+<p>Synthetic demo only. No application data.</p>
+<button id="increment" type="button">Add one</button>
+<p role="status">Count: <span id="count">0</span></p>
+</main>
+<script>
+"use strict";
+const button = document.getElementById("increment");
+const output = document.getElementById("count");
+let count = 0;
+button.addEventListener("click", () => { output.textContent = String(++count); });
+</script>
+</html>
